@@ -1,4 +1,4 @@
-const CACHE = 'zad-v5';
+const CACHE = 'zad-v6';
 const SHELL = [
     './',
     'index.html',
