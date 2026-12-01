@@ -5,7 +5,7 @@ function viewHome() {
     const v = verseOfToday();
     h(`
     <div class="hero">
-        <img class="hero-bg" src="hero.jpg" alt="مسجد تحت سماء ليلية خضراء مع هلال وفوانيس ذهبية">
+        <div class="hero-art" role="img" aria-label="مسجد تحت سماء ليلية خضراء مع هلال ذهبي"></div>
         <div class="hero-over">
             <img class="hero-icon" src="icons/icon-192.png" alt="أيقونة تطبيق زاد">
             <div><div class="hero-name">زاد</div><div class="hero-tag">زادك من الذكر والقرآن كل يوم</div></div>
