@@ -1,4 +1,4 @@
-const CACHE = 'zad-v7';
+const CACHE = 'zad-v8';
 const SHELL = [
     './',
     'index.html',
@@ -8,6 +8,7 @@ const SHELL = [
     'views-worship.js',
     'views-more.js',
     'data.js',
+    'adhan.js',
     'surahs.js',
     'manifest.webmanifest',
     'icons/icon.svg',
