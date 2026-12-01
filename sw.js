@@ -1,4 +1,4 @@
-const CACHE = 'zad-v4';
+const CACHE = 'zad-v5';
 const SHELL = [
     './',
     'index.html',
@@ -9,12 +9,8 @@ const SHELL = [
     'views-more.js',
     'data.js',
     'surahs.js',
-    'hero.jpg',
     'manifest.webmanifest',
-    'icons/icon-192.png',
-    'icons/icon-512.png',
-    'icons/favicon-32.png',
-    'icons/apple-touch-icon.png',
+    'icons/icon.svg',
 ];
 
 self.addEventListener('install', (e) => {
