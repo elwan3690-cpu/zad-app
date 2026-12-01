@@ -91,7 +91,7 @@ function viewMore() {
     <a class="list-row" href="#/sira"><span class="list-ic">📜</span><span class="list-txt"><div class="list-title">السيرة النبوية</div><div class="list-sub">حياة النبي ﷺ في سبع محطات</div></span><span class="chev">‹</span></a>
     <a class="list-row" href="#/sahaba"><span class="list-ic">⭐</span><span class="list-txt"><div class="list-title">قصص الصحابة</div><div class="list-sub">نماذج من حياة أصحابه رضي الله عنهم</div></span><span class="chev">‹</span></a>
     <div class="section-title">قريبًا في التحديثات</div>
-    <div class="list-row"><span class="list-ic">🔔</span><span class="list-txt"><div class="list-title">إشعار الأذان مع كل صلاة</div><div class="list-sub">مع نسخة المتجر</div></span><span class="badge">قريبًا</span></div>
+    <a class="list-row" href="#/prayer"><span class="list-ic">🔔</span><span class="list-txt"><div class="list-title">الأذان التلقائي مع كل صلاة</div><div class="list-sub">فعّله من صفحة الصلاة. وهو مقفول محتاج نسخة أندرويد</div></span><span class="chev">‹</span></a>
     <div class="list-row"><span class="list-ic">📿</span><span class="list-txt"><div class="list-title">السبحة الإلكترونية</div></span><span class="badge">قريبًا</span></div>
     <div class="list-row"><span class="list-ic">📅</span><span class="list-txt"><div class="list-title">التاريخ الهجري والمناسبات</div></span><span class="badge">قريبًا</span></div>
     <div class="section-title">عن التطبيق</div>
