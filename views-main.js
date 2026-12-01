@@ -15,7 +15,7 @@ function viewHome() {
     <div class="sadaqa">
         <span class="star">✦</span>
         <span class="line">هذا التطبيق</span>
-        <span class="name">صدقة جارية عن محمد علوان</span>
+        <span class="name">صدقة جارية عن محمد علوان إن توفاه الله</span>
         <span class="dua">جعلها الله في ميزان حسناته</span>
     </div>
     <div class="section-title">آية اليوم</div>
