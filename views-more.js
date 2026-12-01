@@ -96,10 +96,10 @@ function viewMore() {
     <div class="list-row"><span class="list-ic">📅</span><span class="list-txt"><div class="list-title">التاريخ الهجري والمناسبات</div></span><span class="badge">قريبًا</span></div>
     <div class="section-title">عن التطبيق</div>
     <div class="card" style="text-align:center">
-        <img src="icons/icon-192.png" alt="زاد" style="width:64px; height:64px; border-radius:16px;">
+        <img src="icons/icon.svg" alt="زاد" style="width:64px; height:64px; border-radius:16px;">
         <div style="font-weight:800; font-size:1.1rem; margin-top:8px">زاد</div>
         <div class="muted">زادك من الذكر والقرآن كل يوم</div>
-        <div class="sadaqa" style="margin-top:12px"><span class="star">✦</span><span class="line">هذا التطبيق</span><span class="name">صدقة جارية عن محمد علوان</span><span class="dua">جعلها الله في ميزان حسناته</span></div>
+        <div class="sadaqa" style="margin-top:12px"><span class="star">✦</span><span class="line">هذا التطبيق</span><span class="name">صدقة جارية عن محمد علوان إن توفاه الله</span><span class="dua">جعلها الله في ميزان حسناته</span></div>
         <div class="muted" style="margin-top:10px">الإصدار ${esc(APP_VERSION)}</div>
     </div>
     `);
