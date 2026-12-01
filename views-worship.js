@@ -65,11 +65,12 @@ async function viewPrayer() {
         <button class="btn" id="adhan-play">تشغيل الأذان</button>
         <span class="player-status" id="adhan-status">اختار الصوت واضغط تشغيل</span>
     </div>
-    <div class="notice"><b>قريبًا مع نسخة المتجر:</b> إشعار الأذان بيوصلك مع كل صلاة حتى والتطبيق مقفول.</div>
+    <div id="adhan-settings"></div>
     `);
+    Adhan.renderSettings(document.getElementById('adhan-settings'));
     let adhanPlaying = false;
     document.querySelectorAll('[data-a]').forEach((b) => b.onclick = () => {
-        store.set('zad-adhan', b.dataset.a);
+        store.set('zad-adhan', b.dataset.a); if (Adhan.isOn()) Adhan.prefetch();
         AudioEngine.stop(false); adhanPlaying = false;
         document.getElementById('adhan-play').textContent = 'تشغيل الأذان';
         document.getElementById('adhan-status').textContent = 'اختار الصوت واضغط تشغيل';
