@@ -90,6 +90,8 @@ function viewMore() {
     <a class="list-row" href="#/dua"><span class="list-ic">🤲</span><span class="list-txt"><div class="list-title">دعاء للشهداء</div><div class="list-sub">أدعية وإهداءات</div></span><span class="chev">‹</span></a>
     <a class="list-row" href="#/sira"><span class="list-ic">📜</span><span class="list-txt"><div class="list-title">السيرة النبوية</div><div class="list-sub">حياة النبي ﷺ في سبع محطات</div></span><span class="chev">‹</span></a>
     <a class="list-row" href="#/sahaba"><span class="list-ic">⭐</span><span class="list-txt"><div class="list-title">قصص الصحابة</div><div class="list-sub">نماذج من حياة أصحابه رضي الله عنهم</div></span><span class="chev">‹</span></a>
+    <div class="section-title">الصلاة على النبي ﷺ</div>
+    <div id="salawat-settings"></div>
     <div class="section-title">قريبًا في التحديثات</div>
     <a class="list-row" href="#/prayer"><span class="list-ic">🔔</span><span class="list-txt"><div class="list-title">الأذان التلقائي مع كل صلاة</div><div class="list-sub">فعّله من صفحة الصلاة. وهو مقفول محتاج نسخة أندرويد</div></span><span class="chev">‹</span></a>
     <div class="list-row"><span class="list-ic">📿</span><span class="list-txt"><div class="list-title">السبحة الإلكترونية</div></span><span class="badge">قريبًا</span></div>
@@ -103,4 +105,5 @@ function viewMore() {
         <div class="muted" style="margin-top:10px">الإصدار ${esc(APP_VERSION)}</div>
     </div>
     `);
+    Salawat.renderSettings(document.getElementById('salawat-settings'));
 }
