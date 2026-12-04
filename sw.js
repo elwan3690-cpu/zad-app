@@ -1,4 +1,4 @@
-const CACHE = 'zad-v9';
+const CACHE = 'zad-v10';
 const SHELL = [
     './',
     'index.html',
@@ -13,6 +13,10 @@ const SHELL = [
     'surahs.js',
     'manifest.webmanifest',
     'icons/icon.svg',
+    'icons/icon-192.png',
+    'icons/icon-512.png',
+    'icons/icon-maskable-512.png',
+    'icons/hero.svg',
 ];
 
 self.addEventListener('install', (e) => {
@@ -71,3 +75,4 @@ self.addEventListener('fetch', (e) => {
         );
     }
 });
+
